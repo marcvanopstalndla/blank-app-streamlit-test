@@ -1,0 +1,301 @@
+month;ServiceName;ServiceFamily;Provider;PublisherType;Product;Meter;ChargeType;Cost NOK;Currency
+202601;Foundry Models;AI + Machine Learning;Azure;Microsoft;Image-Dall-E-3 Std LowRes-regnl EP - SE Central;Image-Dall-E-3 Std LowRes-regnl EP Images;Usage;2 056.7153;NOK
+202601;Foundry Models;AI + Machine Learning;Azure;Microsoft;GPT 5 Mini outpt Glbl - SE Central;GPT 5 Mini outpt Glbl 1M Tokens;Usage; 492.7589;NOK
+202601;Foundry Models;AI + Machine Learning;Azure;Microsoft;GPT 5 Mini Inpt Glbl - SE Central;GPT 5 Mini Inpt Glbl 1M Tokens;Usage; 222.9639;NOK
+202601;Foundry Models;AI + Machine Learning;Azure;Microsoft;GPT 5 Mini outpt DZone - SE Central;GPT 5 Mini outpt DZone 1M Tokens;Usage; 155.0164;NOK
+202601;Foundry Models;AI + Machine Learning;Azure;Microsoft;gpt 4o 1120 Outp regnl - SE Central;gpt 4o 1120 Outp regnl Tokens;Usage; 91.2101;NOK
+202601;Foundry Models;AI + Machine Learning;Azure;Microsoft;gpt 4o 1120 Inp regnl - SE Central;gpt 4o 1120 Inp regnl Tokens;Usage; 70.2817;NOK
+202601;Foundry Models;AI + Machine Learning;Azure;Microsoft;gpt 4o 1120 cached Inp regnl - SE Central;gpt 4o 1120 cached Inp regnl Tokens;Usage; 57.2864;NOK
+202601;Foundry Models;AI + Machine Learning;Azure;Microsoft;GPT 5 Mini Inpt DZone - SE Central;GPT 5 Mini Inpt DZone 1M Tokens;Usage; 48.8968;NOK
+202601;Foundry Models;AI + Machine Learning;Azure;Microsoft;GPT 5 Mini cchd Inpt Glbl - SE Central;GPT 5 Mini cchd Inpt Glbl 1M Tokens;Usage; 8.2301;NOK
+202601;Foundry Models;AI + Machine Learning;Azure;Microsoft;Speech-to-Text-Batch-Whisper-regnl - SE Central;Speech-to-Text-Batch-Whisper-regnl Unit;Usage; 6.5493;NOK
+202601;Foundry Models;AI + Machine Learning;Azure;Microsoft;GPT 5 Mini cchd Inpt DZone - SE Central;GPT 5 Mini cchd Inpt DZone 1M Tokens;Usage; 4.5149;NOK
+202601;Foundry Models;AI + Machine Learning;Azure;Microsoft;gpt-4o-mini-0718-Inp-regnl - SE Central;gpt-4o-mini-0718-Inp-regnl Tokens;Usage; 0.5491;NOK
+202601;Foundry Models;AI + Machine Learning;Azure;Microsoft;gpt 4o mini 0718 cached Inp regnl - SE Central;gpt 4o mini 0718 cached Inp regnl Tokens;Usage; 0.3601;NOK
+202601;Foundry Models;AI + Machine Learning;Azure;Microsoft;gpt-4o-mini-0718-Outp-regnl - SE Central;gpt-4o-mini-0718-Outp-regnl Tokens;Usage; 0.3047;NOK
+202601;Foundry Models;AI + Machine Learning;Azure;Microsoft;gpt-4o-0806-Outp-regnl - SE Central;gpt-4o-0806-Outp-regnl Tokens;Usage; 0.0326;NOK
+202601;Foundry Models;AI + Machine Learning;Azure;Microsoft;gpt-4o-0806-Inp-regnl - SE Central;gpt-4o-0806-Inp-regnl Tokens;Usage; 0.0018;NOK
+202601;Container Registry;Containers;Azure;Microsoft;Container Registry - Standard;Standard Registry Unit;Usage; 207.3999;NOK
+202601;Foundry Tools;AI + Machine Learning;Azure;Microsoft;Azure Speech - S1;S1 Neural Text To Speech Characters;Usage; 124.9560;NOK
+202601;Foundry Tools;AI + Machine Learning;Azure;Microsoft;Observability - Evaluations input tokens - SE Central;Evaluations input tokens Tokens;Usage; 15.7678;NOK
+202601;Foundry Tools;AI + Machine Learning;Azure;Microsoft;Observability - Evaluations output tokens - SE Central;Evaluations output tokens Tokens;Usage; 0.8503;NOK
+202601;Azure Container Apps;Compute;Azure;Microsoft;Azure Container Apps - Standard - NO East;Standard Memory Idle Usage;Usage; 69.7742;NOK
+202601;Azure Container Apps;Compute;Azure;Microsoft;Azure Container Apps - Standard - NO East;Standard vCPU Idle Usage;Usage; 34.8871;NOK
+202601;Azure Container Apps;Compute;Azure;Microsoft;Azure Container Apps - Standard - NO East;Standard vCPU Active Usage;Usage; 0.1966;NOK
+202601;Azure Container Apps;Compute;Azure;Microsoft;Azure Container Apps - Standard - NO East;Standard Memory Active Usage;Usage; 0.0493;NOK
+202601;Azure Machine Learning;AI + Machine Learning;Azure;Microsoft;Machine Learning service - Evaluation Input Tokens;Evaluation Input Tokens;Usage; 11.1314;NOK
+202601;Azure Machine Learning;AI + Machine Learning;Azure;Microsoft;Machine Learning service - Evaluation Ouput Tokens - SE Central;Evaluation Ouput Tokens;Usage; 1.0887;NOK
+202601;SaaS;SaaS;Azure;Marketplace;anthropic-claude-sonnet-4-5-plan;Anthropic Claude Sonnet 4.5 - anthropic-claude-sonnet-4-5-plan - paygo-inference-input-tokens;Usage; 0.5678;NOK
+202601;SaaS;SaaS;Azure;Marketplace;anthropic-claude-sonnet-4-5-plan;Anthropic Claude Sonnet 4.5 - anthropic-claude-sonnet-4-5-plan - paygo-inference-output-tokens;Usage; 0.2401;NOK
+202601;Storage;Storage;Azure;Microsoft;Blob Storage - Hot LRS - SE Central;Hot LRS Write Operations;Usage; 0.0075;NOK
+202601;Storage;Storage;Azure;Microsoft;Blob Storage - Hot LRS - SE Central;Hot LRS Data Stored;Usage; 0.0003;NOK
+202601;Key Vault;Security;Azure;Microsoft;Key Vault - Premium;Operations;Usage; 0.0006;NOK
+202512;Foundry Models;AI + Machine Learning;Azure;Microsoft;Image-Dall-E-3 Std LowRes-regnl EP - SE Central;Image-Dall-E-3 Std LowRes-regnl EP Images;Usage;1 784.9591;NOK
+202512;Foundry Models;AI + Machine Learning;Azure;Microsoft;GPT 5 Mini outpt Glbl - SE Central;GPT 5 Mini outpt Glbl 1M Tokens;Usage; 541.0317;NOK
+202512;Foundry Models;AI + Machine Learning;Azure;Microsoft;GPT 5 Mini Inpt Glbl - SE Central;GPT 5 Mini Inpt Glbl 1M Tokens;Usage; 258.5089;NOK
+202512;Foundry Models;AI + Machine Learning;Azure;Microsoft;gpt 4o 1120 cached Inp regnl - SE Central;gpt 4o 1120 cached Inp regnl Tokens;Usage; 68.5337;NOK
+202512;Foundry Models;AI + Machine Learning;Azure;Microsoft;gpt 4o 1120 Outp regnl - SE Central;gpt 4o 1120 Outp regnl Tokens;Usage; 54.5690;NOK
+202512;Foundry Models;AI + Machine Learning;Azure;Microsoft;gpt 4o 1120 Inp regnl - SE Central;gpt 4o 1120 Inp regnl Tokens;Usage; 39.9012;NOK
+202512;Foundry Models;AI + Machine Learning;Azure;Microsoft;GPT 5 Mini cchd Inpt Glbl - SE Central;GPT 5 Mini cchd Inpt Glbl 1M Tokens;Usage; 9.8211;NOK
+202512;Foundry Models;AI + Machine Learning;Azure;Microsoft;Speech-to-Text-Batch-Whisper-regnl - SE Central;Speech-to-Text-Batch-Whisper-regnl Unit;Usage; 6.6713;NOK
+202512;Foundry Models;AI + Machine Learning;Azure;Microsoft;gpt-4o-mini-0718-Inp-regnl - SE Central;gpt-4o-mini-0718-Inp-regnl Tokens;Usage; 1.6489;NOK
+202512;Foundry Models;AI + Machine Learning;Azure;Microsoft;gpt 4o mini 0718 cached Inp regnl - SE Central;gpt 4o mini 0718 cached Inp regnl Tokens;Usage; 1.4394;NOK
+202512;Foundry Models;AI + Machine Learning;Azure;Microsoft;gpt-4o-mini-0718-Outp-regnl - SE Central;gpt-4o-mini-0718-Outp-regnl Tokens;Usage; 0.7058;NOK
+202512;Foundry Models;AI + Machine Learning;Azure;Microsoft;gpt-4o-0806-Inp-regnl - SE Central;gpt-4o-0806-Inp-regnl Tokens;Usage; 0.0827;NOK
+202512;Foundry Models;AI + Machine Learning;Azure;Microsoft;gpt 4o 0806 cached Inp regnl - SE Central;gpt 4o 0806 cached Inp regnl Tokens;Usage; 0.0437;NOK
+202512;Foundry Models;AI + Machine Learning;Azure;Microsoft;gpt-4o-0806-Outp-regnl - SE Central;gpt-4o-0806-Outp-regnl Tokens;Usage; 0.0180;NOK
+202512;Foundry Tools;AI + Machine Learning;Azure;Microsoft;Azure Speech - S1;S1 Neural Text To Speech Characters;Usage;2 330.8777;NOK
+202512;Container Registry;Containers;Azure;Microsoft;Container Registry - Standard;Standard Registry Unit;Usage; 112.5240;NOK
+202512;Azure Container Apps;Compute;Azure;Microsoft;Azure Container Apps - Standard - NO East;Standard vCPU Active Usage;Usage; 42.4567;NOK
+202512;Azure Container Apps;Compute;Azure;Microsoft;Azure Container Apps - Standard - NO East;Standard Memory Idle Usage;Usage; 38.5423;NOK
+202512;Azure Container Apps;Compute;Azure;Microsoft;Azure Container Apps - Standard - NO East;Standard vCPU Idle Usage;Usage; 19.2711;NOK
+202512;Azure Container Apps;Compute;Azure;Microsoft;Azure Container Apps - Standard - NO East;Standard Memory Active Usage;Usage; 10.6146;NOK
+202512;Azure Machine Learning;AI + Machine Learning;Azure;Microsoft;Machine Learning service - Evaluation Input Tokens;Evaluation Input Tokens;Usage; 10.5909;NOK
+202512;Azure Machine Learning;AI + Machine Learning;Azure;Microsoft;Machine Learning service - Evaluation Ouput Tokens - SE Central;Evaluation Ouput Tokens;Usage; 1.1851;NOK
+202512;SaaS;SaaS;Azure;Marketplace;anthropic-claude-sonnet-4-5-plan;Anthropic Claude Sonnet 4.5 - anthropic-claude-sonnet-4-5-plan - paygo-inference-input-tokens;Usage; 0.8806;NOK
+202512;SaaS;SaaS;Azure;Marketplace;anthropic-claude-sonnet-4-5-plan;Anthropic Claude Sonnet 4.5 - anthropic-claude-sonnet-4-5-plan - paygo-inference-output-tokens;Usage; 0.4342;NOK
+202512;Storage;Storage;Azure;Microsoft;Blob Storage - Hot LRS - SE Central;Hot LRS Write Operations;Usage; 0.0075;NOK
+202512;Storage;Storage;Azure;Microsoft;Blob Storage - Hot LRS - NO East;LRS List and Create Container Operations;Usage; 0.0016;NOK
+202512;Storage;Storage;Azure;Microsoft;Blob Storage - Hot LRS - NO East;All Other Operations;Usage; 0.0016;NOK
+202512;Storage;Storage;Azure;Microsoft;Blob Storage - Hot LRS - NO East;Hot LRS Write Operations;Usage; 0.0011;NOK
+202512;Storage;Storage;Azure;Microsoft;Blob Storage - Hot LRS - NO East;Hot Read Operations;Usage; 0.0008;NOK
+202512;Storage;Storage;Azure;Microsoft;Blob Storage - Hot LRS - SE Central;Hot LRS Data Stored;Usage; 0.0003;NOK
+202512;Storage;Storage;Azure;Microsoft;Blob Storage - Hot LRS - NO East;Hot LRS Data Stored;Usage; 0.0002;NOK
+202511;Foundry Models;AI + Machine Learning;Azure;Microsoft;Image-Dall-E-3 Std LowRes-regnl EP - SE Central;Image-Dall-E-3 Std LowRes-regnl EP Images;Usage;4 105.6154;NOK
+202511;Foundry Models;AI + Machine Learning;Azure;Microsoft;GPT 5 Mini outpt Glbl - SE Central;GPT 5 Mini outpt Glbl 1M Tokens;Usage; 986.7775;NOK
+202511;Foundry Models;AI + Machine Learning;Azure;Microsoft;GPT 5 Mini Inpt Glbl - SE Central;GPT 5 Mini Inpt Glbl 1M Tokens;Usage; 365.3541;NOK
+202511;Foundry Models;AI + Machine Learning;Azure;Microsoft;gpt 4o 1120 cached Inp regnl - SE Central;gpt 4o 1120 cached Inp regnl Tokens;Usage; 280.5665;NOK
+202511;Foundry Models;AI + Machine Learning;Azure;Microsoft;gpt 4o 1120 Outp regnl - SE Central;gpt 4o 1120 Outp regnl Tokens;Usage; 247.4759;NOK
+202511;Foundry Models;AI + Machine Learning;Azure;Microsoft;gpt 4o 1120 Inp regnl - SE Central;gpt 4o 1120 Inp regnl Tokens;Usage; 220.5433;NOK
+202511;Foundry Models;AI + Machine Learning;Azure;Microsoft;GPT 5 Mini cchd Inpt Glbl - SE Central;GPT 5 Mini cchd Inpt Glbl 1M Tokens;Usage; 28.4600;NOK
+202511;Foundry Models;AI + Machine Learning;Azure;Microsoft;Speech-to-Text-Batch-Whisper-regnl - SE Central;Speech-to-Text-Batch-Whisper-regnl Unit;Usage; 6.7993;NOK
+202511;Foundry Models;AI + Machine Learning;Azure;Microsoft;gpt-4o-mini-0718-Outp-regnl - SE Central;gpt-4o-mini-0718-Outp-regnl Tokens;Usage; 6.5615;NOK
+202511;Foundry Models;AI + Machine Learning;Azure;Microsoft;gpt-4o-mini-0718-Inp-regnl - SE Central;gpt-4o-mini-0718-Inp-regnl Tokens;Usage; 3.6040;NOK
+202511;Foundry Models;AI + Machine Learning;Azure;Microsoft;gpt 4o mini 0718 cached Inp regnl - SE Central;gpt 4o mini 0718 cached Inp regnl Tokens;Usage; 3.4191;NOK
+202511;Foundry Models;AI + Machine Learning;Azure;Microsoft;gpt-4o-0806-Outp-regnl - SE Central;gpt-4o-0806-Outp-regnl Tokens;Usage; 0.0130;NOK
+202511;Foundry Models;AI + Machine Learning;Azure;Microsoft;gpt-4o-0806-Inp-regnl - SE Central;gpt-4o-0806-Inp-regnl Tokens;Usage; 0.0113;NOK
+202511;Foundry Tools;AI + Machine Learning;Azure;Microsoft;Azure Speech - S1;S1 Neural Text To Speech Characters;Usage; 13.8133;NOK
+202511;Storage;Storage;Azure;Microsoft;Blob Storage - Hot LRS - SE Central;Hot LRS Write Operations;Usage; 0.0066;NOK
+202511;Storage;Storage;Azure;Microsoft;Blob Storage - Hot LRS - NO East;LRS List and Create Container Operations;Usage; 0.0024;NOK
+202511;Storage;Storage;Azure;Microsoft;Blob Storage - Hot LRS - NO East;All Other Operations;Usage; 0.0023;NOK
+202511;Storage;Storage;Azure;Microsoft;Blob Storage - Hot LRS - NO East;Hot LRS Write Operations;Usage; 0.0009;NOK
+202511;Storage;Storage;Azure;Microsoft;Blob Storage - Hot LRS - NO East;Hot Read Operations;Usage; 0.0008;NOK
+202511;Storage;Storage;Azure;Microsoft;Blob Storage - Hot LRS - SE Central;LRS List and Create Container Operations;Usage; 0.0004;NOK
+202511;Storage;Storage;Azure;Microsoft;Blob Storage - Hot LRS - SE Central;Hot LRS Data Stored;Usage; 0.0003;NOK
+202511;Storage;Storage;Azure;Microsoft;Blob Storage - Hot LRS - SE Central;All Other Operations;Usage; 0.0001;NOK
+202510;Cognitive Services;AI + Machine Learning;Azure;Microsoft;Image-Dall-E-3 Std LowRes-regnl EP - SE Central;Image-Dall-E-3 Std LowRes-regnl EP Images;Usage;3 731.4065;NOK
+202510;Cognitive Services;AI + Machine Learning;Azure;Microsoft;Speech - S1;S1 Neural Text To Speech Characters;Usage; 592.5974;NOK
+202510;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt-4o-0806-Outp-regnl - SE Central;gpt-4o-0806-Outp-regnl Tokens;Usage; 374.4607;NOK
+202510;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt-4o-0806-Inp-regnl - SE Central;gpt-4o-0806-Inp-regnl Tokens;Usage; 339.8370;NOK
+202510;Cognitive Services;AI + Machine Learning;Azure;Microsoft;GPT 5 Mini outpt Glbl - SE Central;GPT 5 Mini outpt Glbl 1M Tokens;Usage; 280.2960;NOK
+202510;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt-4o-mini-0718-Outp-regnl - SE Central;gpt-4o-mini-0718-Outp-regnl Tokens;Usage; 254.2079;NOK
+202510;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt 4o 0806 cached Inp regnl - SE Central;gpt 4o 0806 cached Inp regnl Tokens;Usage; 195.2165;NOK
+202510;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt-4o-mini-0718-Inp-regnl - SE Central;gpt-4o-mini-0718-Inp-regnl Tokens;Usage; 130.1921;NOK
+202510;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt 4o 1120 Outp regnl - SE Central;gpt 4o 1120 Outp regnl Tokens;Usage; 75.7880;NOK
+202510;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt 4o 1120 cached Inp regnl - SE Central;gpt 4o 1120 cached Inp regnl Tokens;Usage; 65.7977;NOK
+202510;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt 4o mini 0718 cached Inp regnl - SE Central;gpt 4o mini 0718 cached Inp regnl Tokens;Usage; 57.2037;NOK
+202510;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt 4o 1120 Inp regnl - SE Central;gpt 4o 1120 Inp regnl Tokens;Usage; 46.9746;NOK
+202510;Cognitive Services;AI + Machine Learning;Azure;Microsoft;GPT 5 Mini Inpt Glbl - SE Central;GPT 5 Mini Inpt Glbl 1M Tokens;Usage; 20.7042;NOK
+202510;Cognitive Services;AI + Machine Learning;Azure;Microsoft;GPT 5 Mini cchd Inpt Glbl - SE Central;GPT 5 Mini cchd Inpt Glbl 1M Tokens;Usage; 1.9051;NOK
+202510;Cognitive Services;AI + Machine Learning;Azure;Microsoft;Speech-to-Text-Batch-Whisper-regnl - SE Central;Speech-to-Text-Batch-Whisper-regnl Unit;Usage; 1.6486;NOK
+202510;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt-4-turbo-128K Output-regional - SE Central;gpt-4-turbo-128K Output-regional Tokens;Usage; 0.0308;NOK
+202510;Cognitive Services;AI + Machine Learning;Azure;Microsoft;GPT 5 Chat outpt Glbl - SE Central;GPT 5 Chat outpt Glbl 1M Tokens;Usage; 0.0121;NOK
+202510;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt-4-turbo-128K Input-regional - SE Central;gpt-4-turbo-128K Input-regional Tokens;Usage; 0.0060;NOK
+202510;Cognitive Services;AI + Machine Learning;Azure;Microsoft;GPT 5 Chat Inpt Glbl - SE Central;GPT 5 Chat Inpt Glbl 1M Tokens;Usage; 0.0003;NOK
+202510;Storage;Storage;Azure;Microsoft;Blob Storage - Hot LRS - FR Central;All Other Operations;Usage; 0.0006;NOK
+202509;Cognitive Services;AI + Machine Learning;Azure;Microsoft;Image-Dall-E-3 Std LowRes-regnl EP - SE Central;Image-Dall-E-3 Std LowRes-regnl EP Images;Usage;4 238.0489;NOK
+202509;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt-4o-0806-Inp-regnl - SE Central;gpt-4o-0806-Inp-regnl Tokens;Usage; 617.2466;NOK
+202509;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt-4o-0806-Outp-regnl - SE Central;gpt-4o-0806-Outp-regnl Tokens;Usage; 606.9045;NOK
+202509;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt-4-turbo-128K Input-regional - SE Central;gpt-4-turbo-128K Input-regional Tokens;Usage; 445.7681;NOK
+202509;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt 4o 0806 cached Inp regnl - SE Central;gpt 4o 0806 cached Inp regnl Tokens;Usage; 369.6588;NOK
+202509;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt-4o-mini-0718-Outp-regnl - SE Central;gpt-4o-mini-0718-Outp-regnl Tokens;Usage; 321.9809;NOK
+202509;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt-4-turbo-128K Output-regional - SE Central;gpt-4-turbo-128K Output-regional Tokens;Usage; 210.3878;NOK
+202509;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt-4o-mini-0718-Inp-regnl - SE Central;gpt-4o-mini-0718-Inp-regnl Tokens;Usage; 209.3502;NOK
+202509;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt 4o mini 0718 cached Inp regnl - SE Central;gpt 4o mini 0718 cached Inp regnl Tokens;Usage; 42.6200;NOK
+202509;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt 4o 1120 Outp regnl - SE Central;gpt 4o 1120 Outp regnl Tokens;Usage; 4.1749;NOK
+202509;Cognitive Services;AI + Machine Learning;Azure;Microsoft;GPT 5 Mini outpt Glbl - SE Central;GPT 5 Mini outpt Glbl 1M Tokens;Usage; 1.5642;NOK
+202509;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt 4o 1120 Inp regnl - SE Central;gpt 4o 1120 Inp regnl Tokens;Usage; 1.3340;NOK
+202509;Cognitive Services;AI + Machine Learning;Azure;Microsoft;Speech - S1;S1 Neural Text To Speech Characters;Usage; 0.3898;NOK
+202509;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt 4o 1120 cached Inp regnl - SE Central;gpt 4o 1120 cached Inp regnl Tokens;Usage; 0.3063;NOK
+202509;Cognitive Services;AI + Machine Learning;Azure;Microsoft;GPT 5 Mini Inpt Glbl - SE Central;GPT 5 Mini Inpt Glbl 1M Tokens;Usage; 0.1582;NOK
+202509;Cognitive Services;AI + Machine Learning;Azure;Microsoft;Speech-to-Text-Batch-Whisper-regnl - SE Central;Speech-to-Text-Batch-Whisper-regnl Unit;Usage; 0.0307;NOK
+202509;Cognitive Services;AI + Machine Learning;Azure;Microsoft;GPT 5 Mini cchd Inpt Glbl - SE Central;GPT 5 Mini cchd Inpt Glbl 1M Tokens;Usage; 0.0059;NOK
+202509;Storage;Storage;Azure;Microsoft;Blob Storage - Hot LRS - FR Central;All Other Operations;Usage; 0.0008;NOK
+202508;Cognitive Services;AI + Machine Learning;Azure;Microsoft;Image-Dall-E-3 Std LowRes-regnl EP - SE Central;Image-Dall-E-3 Std LowRes-regnl EP Images;Usage;2 466.3458;NOK
+202508;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt-4-turbo-128K Input-regional - SE Central;gpt-4-turbo-128K Input-regional Tokens;Usage; 146.3677;NOK
+202508;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt-4-turbo-128K Output-regional - SE Central;gpt-4-turbo-128K Output-regional Tokens;Usage; 133.3153;NOK
+202508;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt-4o-mini-0718-Outp-regnl - SE Central;gpt-4o-mini-0718-Outp-regnl Tokens;Usage; 126.8116;NOK
+202508;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt-4o-0806-Inp-regnl - SE Central;gpt-4o-0806-Inp-regnl Tokens;Usage; 92.2045;NOK
+202508;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt-4o-0806-Outp-regnl - SE Central;gpt-4o-0806-Outp-regnl Tokens;Usage; 64.5325;NOK
+202508;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt-4o-mini-0718-Inp-regnl - SE Central;gpt-4o-mini-0718-Inp-regnl Tokens;Usage; 62.3643;NOK
+202508;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt 4o 0806 cached Inp regnl - SE Central;gpt 4o 0806 cached Inp regnl Tokens;Usage; 20.8042;NOK
+202508;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt 4o mini 0718 cached Inp regnl - SE Central;gpt 4o mini 0718 cached Inp regnl Tokens;Usage; 5.5629;NOK
+202508;Cognitive Services;AI + Machine Learning;Azure;Microsoft;Speech - S1;S1 Neural Text To Speech Characters;Usage; 4.8499;NOK
+202508;Cognitive Services;AI + Machine Learning;Azure;Microsoft;Speech-to-Text-Batch-Whisper-regnl - SE Central;Speech-to-Text-Batch-Whisper-regnl Unit;Usage; 0.6079;NOK
+202508;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt-35-turbo-16K-0125 Input-regional - EU West;gpt-35-turbo-16K-0125 Input-regional Tokens;Usage; 0.0013;NOK
+202508;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt-35-turbo-16K-0125 Output-regional - EU West;gpt-35-turbo-16K-0125 Output-regional Tokens;Usage; 0.0013;NOK
+202508;Storage;Storage;Azure;Microsoft;Blob Storage - Hot LRS - FR Central;All Other Operations;Usage; 0.0013;NOK
+202507;Cognitive Services;AI + Machine Learning;Azure;Microsoft;Image-Dall-E-3 Std LowRes-regnl EP - SE Central;Image-Dall-E-3 Std LowRes-regnl EP Images;Usage; 84.9516;NOK
+202507;Cognitive Services;AI + Machine Learning;Azure;Microsoft;Speech - S1;S1 Neural Text To Speech Characters;Usage; 6.1893;NOK
+202507;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt-4o-mini-0718-Outp-regnl - SE Central;gpt-4o-mini-0718-Outp-regnl Tokens;Usage; 5.4950;NOK
+202507;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt-4o-mini-0718-Inp-regnl - SE Central;gpt-4o-mini-0718-Inp-regnl Tokens;Usage; 4.4574;NOK
+202507;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt-4o-0806-Inp-regnl - SE Central;gpt-4o-0806-Inp-regnl Tokens;Usage; 1.7934;NOK
+202507;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt-4-turbo-128K Output-regional - SE Central;gpt-4-turbo-128K Output-regional Tokens;Usage; 1.2420;NOK
+202507;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt-4-turbo-128K Input-regional - SE Central;gpt-4-turbo-128K Input-regional Tokens;Usage; 1.2292;NOK
+202507;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt 4o 0806 cached Inp regnl - SE Central;gpt 4o 0806 cached Inp regnl Tokens;Usage; 0.9863;NOK
+202507;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt-4o-0806-Outp-regnl - SE Central;gpt-4o-0806-Outp-regnl Tokens;Usage; 0.7168;NOK
+202507;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt 4o mini 0718 cached Inp regnl - SE Central;gpt 4o mini 0718 cached Inp regnl Tokens;Usage; 0.2694;NOK
+202507;Cognitive Services;AI + Machine Learning;Azure;Microsoft;Speech-to-Text-Batch-Whisper-regnl - SE Central;Speech-to-Text-Batch-Whisper-regnl Unit;Usage; 0.2446;NOK
+202507;Cognitive Services;AI + Machine Learning;Azure;Microsoft;text-embedding-3-large-regional - SE Central;text-embedding-3-large-regional Tokens;Usage; 0.0012;NOK
+202507;Storage;Storage;Azure;Microsoft;Blob Storage - Hot LRS - FR Central;All Other Operations;Usage; 0.0012;NOK
+202506;Cognitive Services;AI + Machine Learning;Azure;Microsoft;Image-Dall-E-3 Std LowRes-regnl EP - SE Central;Image-Dall-E-3 Std LowRes-regnl EP Images;Usage; 914.1470;NOK
+202506;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt-4o-mini-0718-Outp-regnl - SE Central;gpt-4o-mini-0718-Outp-regnl Tokens;Usage; 247.1246;NOK
+202506;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt-4o-mini-0718-Inp-regnl - SE Central;gpt-4o-mini-0718-Inp-regnl Tokens;Usage; 219.1165;NOK
+202506;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt-4-turbo-128K Input-regional - SE Central;gpt-4-turbo-128K Input-regional Tokens;Usage; 137.7306;NOK
+202506;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt-4o-0806-Inp-regnl - SE Central;gpt-4o-0806-Inp-regnl Tokens;Usage; 102.1415;NOK
+202506;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt-4-turbo-128K Output-regional - SE Central;gpt-4-turbo-128K Output-regional Tokens;Usage; 84.0384;NOK
+202506;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt-4o-0806-Outp-regnl - SE Central;gpt-4o-0806-Outp-regnl Tokens;Usage; 55.4408;NOK
+202506;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt 4o mini 0718 cached Inp regnl - SE Central;gpt 4o mini 0718 cached Inp regnl Tokens;Usage; 10.7590;NOK
+202506;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt 4o 0806 cached Inp regnl - SE Central;gpt 4o 0806 cached Inp regnl Tokens;Usage; 9.5511;NOK
+202506;Cognitive Services;AI + Machine Learning;Azure;Microsoft;Speech - S1;S1 Neural Text To Speech Characters;Usage; 0.0352;NOK
+202506;Cognitive Services;AI + Machine Learning;Azure;Microsoft;Speech-to-Text-Batch-Whisper-regnl - SE Central;Speech-to-Text-Batch-Whisper-regnl Unit;Usage; 0.0325;NOK
+202506;Cognitive Services;AI + Machine Learning;Azure;Microsoft;text-embedding-3-large-regional - SE Central;text-embedding-3-large-regional Tokens;Usage; 0.0001;NOK
+202506;Storage;Storage;Azure;Microsoft;Blob Storage - Hot LRS - FR Central;All Other Operations;Usage; 0.0013;NOK
+202505;Cognitive Services;AI + Machine Learning;Azure;Microsoft;Image-Dall-E-3 Std LowRes-regnl EP - SE Central;Image-Dall-E-3 Std LowRes-regnl EP Images;Usage;2 649.5124;NOK
+202505;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt-4-turbo-128K Input-regional - SE Central;gpt-4-turbo-128K Input-regional Tokens;Usage; 740.3735;NOK
+202505;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt-4o-mini-0718-Outp-regnl - SE Central;gpt-4o-mini-0718-Outp-regnl Tokens;Usage; 609.7328;NOK
+202505;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt-4o-mini-0718-Inp-regnl - SE Central;gpt-4o-mini-0718-Inp-regnl Tokens;Usage; 503.7373;NOK
+202505;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt-4-turbo-128K Output-regional - SE Central;gpt-4-turbo-128K Output-regional Tokens;Usage; 380.0264;NOK
+202505;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt-4o-0806-Inp-regnl - SE Central;gpt-4o-0806-Inp-regnl Tokens;Usage; 375.9043;NOK
+202505;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt-4o-0806-Outp-regnl - SE Central;gpt-4o-0806-Outp-regnl Tokens;Usage; 190.0199;NOK
+202505;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt 4o 0806 cached Inp regnl - SE Central;gpt 4o 0806 cached Inp regnl Tokens;Usage; 79.0316;NOK
+202505;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt 4o mini 0718 cached Inp regnl - SE Central;gpt 4o mini 0718 cached Inp regnl Tokens;Usage; 26.3197;NOK
+202505;Cognitive Services;AI + Machine Learning;Azure;Microsoft;Speech - S1;S1 Neural Text To Speech Characters;Usage; 3.0065;NOK
+202505;Cognitive Services;AI + Machine Learning;Azure;Microsoft;Speech-to-Text-Batch-Whisper-regnl - SE Central;Speech-to-Text-Batch-Whisper-regnl Unit;Usage; 1.0587;NOK
+202505;Storage;Storage;Azure;Microsoft;Blob Storage - Hot LRS - FR Central;All Other Operations;Usage; 0.0013;NOK
+202504;Cognitive Services;AI + Machine Learning;Azure;Microsoft;Image-Dall-E-3 Std LowRes-regnl EP - SE Central;Image-Dall-E-3 Std LowRes-regnl EP Images;Usage;5 043.4668;NOK
+202504;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt-4o-mini-0718-Outp-regnl - SE Central;gpt-4o-mini-0718-Outp-regnl Tokens;Usage; 567.8140;NOK
+202504;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt-4-turbo-128K Input-regional - SE Central;gpt-4-turbo-128K Input-regional Tokens;Usage; 532.5072;NOK
+202504;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt-4o-mini-0718-Inp-regnl - SE Central;gpt-4o-mini-0718-Inp-regnl Tokens;Usage; 473.1141;NOK
+202504;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt 4o 0513 Input regional - SE Central;gpt 4o 0513 Input regional Tokens;Usage; 386.6750;NOK
+202504;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt-4-turbo-128K Output-regional - SE Central;gpt-4-turbo-128K Output-regional Tokens;Usage; 336.7287;NOK
+202504;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt-4o-0806-Inp-regnl - SE Central;gpt-4o-0806-Inp-regnl Tokens;Usage; 215.9233;NOK
+202504;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt 4o 0513 Output regional - SE Central;gpt 4o 0513 Output regional Tokens;Usage; 119.4927;NOK
+202504;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt-4o-0806-Outp-regnl - SE Central;gpt-4o-0806-Outp-regnl Tokens;Usage; 93.5527;NOK
+202504;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt 4o 0806 cached Inp regnl - SE Central;gpt 4o 0806 cached Inp regnl Tokens;Usage; 74.2527;NOK
+202504;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt 4o mini 0718 cached Inp regnl - SE Central;gpt 4o mini 0718 cached Inp regnl Tokens;Usage; 10.8628;NOK
+202504;Cognitive Services;AI + Machine Learning;Azure;Microsoft;Speech - S1;S1 Neural Text To Speech Characters;Usage; 3.6103;NOK
+202504;Cognitive Services;AI + Machine Learning;Azure;Microsoft;Speech-to-Text-Batch-Whisper-regnl - SE Central;Speech-to-Text-Batch-Whisper-regnl Unit;Usage; 0.8502;NOK
+202504;Cognitive Services;AI + Machine Learning;Azure;Microsoft;text-embedding-3-large-regional - SE Central;text-embedding-3-large-regional Tokens;Usage; 0.0002;NOK
+202504;Storage;Storage;Azure;Microsoft;Blob Storage - Hot LRS - FR Central;All Other Operations;Usage; 0.0013;NOK
+202503;Cognitive Services;AI + Machine Learning;Azure;Microsoft;Image-Dall-E-3 Std LowRes-regnl EP - SE Central;Image-Dall-E-3 Std LowRes-regnl EP Images;Usage;7 246.8025;NOK
+202503;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt-4-turbo-128K Input-regional - SE Central;gpt-4-turbo-128K Input-regional Tokens;Usage; 996.3476;NOK
+202503;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt 4o 0513 Input regional - SE Central;gpt 4o 0513 Input regional Tokens;Usage; 793.2928;NOK
+202503;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt-4o-mini-0718-Outp-regnl - SE Central;gpt-4o-mini-0718-Outp-regnl Tokens;Usage; 789.4553;NOK
+202503;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt-4o-mini-0718-Inp-regnl - SE Central;gpt-4o-mini-0718-Inp-regnl Tokens;Usage; 648.2499;NOK
+202503;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt-4-turbo-128K Output-regional - SE Central;gpt-4-turbo-128K Output-regional Tokens;Usage; 556.2517;NOK
+202503;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt 4o 0513 Output regional - SE Central;gpt 4o 0513 Output regional Tokens;Usage; 337.9415;NOK
+202503;Cognitive Services;AI + Machine Learning;Azure;Microsoft;Speech - S1;S1 Neural Text To Speech Characters;Usage; 2.7446;NOK
+202503;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt 4o mini 0718 cached Inp regnl - SE Central;gpt 4o mini 0718 cached Inp regnl Tokens;Usage; 1.8285;NOK
+202503;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt-35-turbo-16k-Output-regional - SE Central;gpt-35-turbo-16k-Output-regional Tokens;Usage; 0.1259;NOK
+202503;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt-35-turbo-16k-Input-regional - SE Central;gpt-35-turbo-16k-Input-regional Tokens;Usage; 0.0074;NOK
+202503;Cognitive Services;AI + Machine Learning;Azure;Microsoft;text-embedding-3-large-regional - SE Central;text-embedding-3-large-regional Tokens;Usage; 0.0007;NOK
+202503;Storage;Storage;Azure;Microsoft;Tables - LRS - FR Central;LRS Data Stored;Usage; 0.0028;NOK
+202503;Storage;Storage;Azure;Microsoft;Blob Storage - Hot LRS - FR Central;All Other Operations;Usage; 0.0014;NOK
+202502;Cognitive Services;AI + Machine Learning;Azure;Microsoft;Image-Dall-E-3 Std LowRes-regnl EP - SE Central;Image-Dall-E-3 Std LowRes-regnl EP Images;Usage;5 951.0225;NOK
+202502;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt 4o 0513 Input regional - SE Central;gpt 4o 0513 Input regional Tokens;Usage;1 027.8429;NOK
+202502;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt-4-turbo-128K Input-regional - SE Central;gpt-4-turbo-128K Input-regional Tokens;Usage; 672.1298;NOK
+202502;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt-4o-mini-0718-Outp-regnl - SE Central;gpt-4o-mini-0718-Outp-regnl Tokens;Usage; 651.8513;NOK
+202502;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt-4o-mini-0718-Inp-regnl - SE Central;gpt-4o-mini-0718-Inp-regnl Tokens;Usage; 521.4091;NOK
+202502;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt 4o 0513 Output regional - SE Central;gpt 4o 0513 Output regional Tokens;Usage; 337.5258;NOK
+202502;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt-4-turbo-128K Output-regional - SE Central;gpt-4-turbo-128K Output-regional Tokens;Usage; 334.4254;NOK
+202502;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt 4o mini 0718 cached Inp regnl - SE Central;gpt 4o mini 0718 cached Inp regnl Tokens;Usage; 4.3691;NOK
+202502;Cognitive Services;AI + Machine Learning;Azure;Microsoft;Speech - S1;S1 Neural Text To Speech Characters;Usage; 0.2723;NOK
+202502;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt-35-turbo-16K-0125 Output-regional - EU West;gpt-35-turbo-16K-0125 Output-regional Tokens;Usage; 0.1899;NOK
+202502;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt-35-turbo-16K-0125 Input-regional - EU West;gpt-35-turbo-16K-0125 Input-regional Tokens;Usage; 0.0005;NOK
+202502;Cognitive Services;AI + Machine Learning;Azure;Microsoft;text-embedding-3-large-regional - SE Central;text-embedding-3-large-regional Tokens;Usage; 0.0003;NOK
+202502;Storage;Storage;Azure;Microsoft;Tables - LRS - FR Central;LRS Data Stored;Usage; 0.0082;NOK
+202502;Storage;Storage;Azure;Microsoft;Tables - LRS;Batch Write Operations;Usage; 0.0028;NOK
+202502;Storage;Storage;Azure;Microsoft;Blob Storage - Hot LRS - FR Central;All Other Operations;Usage; 0.0013;NOK
+202501;Cognitive Services;AI + Machine Learning;Azure;Microsoft;Image-Dall-E-3 Std LowRes-regnl EP - SE Central;Image-Dall-E-3 Std LowRes-regnl EP Images;Usage;7 629.7225;NOK
+202501;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt-4o-mini-0718-Outp-regnl - SE Central;gpt-4o-mini-0718-Outp-regnl Tokens;Usage; 759.5763;NOK
+202501;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt 4o 0513 Input regional - SE Central;gpt 4o 0513 Input regional Tokens;Usage; 592.6290;NOK
+202501;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt-4-turbo-128K Input-regional - SE Central;gpt-4-turbo-128K Input-regional Tokens;Usage; 581.0254;NOK
+202501;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt-4o-mini-0718-Inp-regnl - SE Central;gpt-4o-mini-0718-Inp-regnl Tokens;Usage; 566.0842;NOK
+202501;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt-4-turbo-128K Output-regional - SE Central;gpt-4-turbo-128K Output-regional Tokens;Usage; 343.0849;NOK
+202501;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt 4o 0513 Output regional - SE Central;gpt 4o 0513 Output regional Tokens;Usage; 331.3666;NOK
+202501;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt 4o mini 0718 cached Inp regnl - SE Central;gpt 4o mini 0718 cached Inp regnl Tokens;Usage; 1.6142;NOK
+202501;Cognitive Services;AI + Machine Learning;Azure;Microsoft;Speech - S1;S1 Neural Text To Speech Characters;Usage; 0.4797;NOK
+202501;Cognitive Services;AI + Machine Learning;Azure;Microsoft;Speech-to-Text-Batch-Whisper-regnl - SE Central;Speech-to-Text-Batch-Whisper-regnl Unit;Usage; 0.1648;NOK
+202501;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt-35-turbo-16k-Input-regional - SE Central;gpt-35-turbo-16k-Input-regional Tokens;Usage; 0.0384;NOK
+202501;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt-35-turbo-16k-Output-regional - SE Central;gpt-35-turbo-16k-Output-regional Tokens;Usage; 0.0374;NOK
+202501;Cognitive Services;AI + Machine Learning;Azure;Microsoft;text-embedding-3-large-regional - SE Central;text-embedding-3-large-regional Tokens;Usage; 0.0001;NOK
+202501;Storage;Storage;Azure;Microsoft;Tables - LRS - FR Central;LRS Data Stored;Usage; 0.0057;NOK
+202501;Storage;Storage;Azure;Microsoft;Tables - LRS;Batch Write Operations;Usage; 0.0037;NOK
+202501;Storage;Storage;Azure;Microsoft;Blob Storage - Hot LRS - FR Central;All Other Operations;Usage; 0.0015;NOK
+202501;Key Vault;Security;Azure;Microsoft;Key Vault - Premium;Operations;Usage; 0.0005;NOK
+202412;Cognitive Services;AI + Machine Learning;Azure;Microsoft;Image-Dall-E-3 Std LowRes-regnl EP - SE Central;Image-Dall-E-3 Std LowRes-regnl EP Images;Usage;5 847.8717;NOK
+202412;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt-4-turbo-128K Input-regional - SE Central;gpt-4-turbo-128K Input-regional Tokens;Usage; 961.9010;NOK
+202412;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt-4o-mini-0718-Outp-regnl - SE Central;gpt-4o-mini-0718-Outp-regnl Tokens;Usage; 593.4812;NOK
+202412;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt-4o-mini-0718-Inp-regnl - SE Central;gpt-4o-mini-0718-Inp-regnl Tokens;Usage; 477.4107;NOK
+202412;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt 4o 0513 Input regional - SE Central;gpt 4o 0513 Input regional Tokens;Usage; 471.8777;NOK
+202412;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt-4-turbo-128K Output-regional - SE Central;gpt-4-turbo-128K Output-regional Tokens;Usage; 469.1972;NOK
+202412;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt 4o 0513 Output regional - SE Central;gpt 4o 0513 Output regional Tokens;Usage; 293.7506;NOK
+202412;Cognitive Services;AI + Machine Learning;Azure;Microsoft;Az-GPT-3.5-turbo;Az-GPT-3.5-turbo Tokens;Usage; 57.6282;NOK
+202412;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt 4o mini 0718 cached Inp regnl - SE Central;gpt 4o mini 0718 cached Inp regnl Tokens;Usage; 1.2260;NOK
+202412;Cognitive Services;AI + Machine Learning;Azure;Microsoft;Speech - S1;S1 Neural Text To Speech Characters;Usage; 0.1101;NOK
+202412;Cognitive Services;AI + Machine Learning;Azure;Microsoft;Speech - OAI-based Neural Text to Speech;OAI-based Neural Text to Speech Characters;Usage; 0.0434;NOK
+202412;Cognitive Services;AI + Machine Learning;Azure;Microsoft;Speech-to-Text-Batch-Whisper-regnl - SE Central;Speech-to-Text-Batch-Whisper-regnl Unit;Usage; 0.0302;NOK
+202412;Cognitive Services;AI + Machine Learning;Azure;Microsoft;Speech-Text to Speech-Regional - SE Central;Speech-Text to Speech-Regional Characters;Usage; 0.0084;NOK
+202412;Cognitive Services;AI + Machine Learning;Azure;Microsoft;text-embedding-3-large-regional - SE Central;text-embedding-3-large-regional Tokens;Usage; 0.0004;NOK
+202412;Storage;Storage;Azure;Microsoft;Tables - LRS - FR Central;LRS Data Stored;Usage; 0.0056;NOK
+202412;Storage;Storage;Azure;Microsoft;Tables - LRS;Batch Write Operations;Usage; 0.0037;NOK
+202412;Storage;Storage;Azure;Microsoft;Blob Storage - Hot LRS - FR Central;All Other Operations;Usage; 0.0014;NOK
+202412;Key Vault;Security;Azure;Microsoft;Key Vault - Premium;Operations;Usage; 0.0001;NOK
+202411;Cognitive Services;AI + Machine Learning;Azure;Microsoft;Image-Dall-E-3 Std LowRes-regnl EP - SE Central;Image-Dall-E-3 Std LowRes-regnl EP Images;Usage;11 170.1940;NOK
+202411;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt-4-turbo-128K Input-regional - SE Central;gpt-4-turbo-128K Input-regional Tokens;Usage;1 673.9792;NOK
+202411;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt 4o 0513 Input regional - SE Central;gpt 4o 0513 Input regional Tokens;Usage; 954.7625;NOK
+202411;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt-4o-mini-0718-Outp-regnl - SE Central;gpt-4o-mini-0718-Outp-regnl Tokens;Usage; 912.9193;NOK
+202411;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt-4-turbo-128K Output-regional - SE Central;gpt-4-turbo-128K Output-regional Tokens;Usage; 878.2801;NOK
+202411;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt-4o-mini-0718-Inp-regnl - SE Central;gpt-4o-mini-0718-Inp-regnl Tokens;Usage; 703.3303;NOK
+202411;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt 4o 0513 Output regional - SE Central;gpt 4o 0513 Output regional Tokens;Usage; 576.3798;NOK
+202411;Cognitive Services;AI + Machine Learning;Azure;Microsoft;Az-GPT-3.5-turbo;Az-GPT-3.5-turbo Tokens;Usage; 233.2742;NOK
+202411;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt 4o mini 0718 cached Inp regnl - SE Central;gpt 4o mini 0718 cached Inp regnl Tokens;Usage; 0.7461;NOK
+202411;Cognitive Services;AI + Machine Learning;Azure;Microsoft;Speech-Text to Speech-Regional - SE Central;Speech-Text to Speech-Regional Characters;Usage; 0.7125;NOK
+202411;Cognitive Services;AI + Machine Learning;Azure;Microsoft;Speech-to-Text-Batch-Whisper-regnl - SE Central;Speech-to-Text-Batch-Whisper-regnl Unit;Usage; 0.4649;NOK
+202411;Cognitive Services;AI + Machine Learning;Azure;Microsoft;text-embedding-3-large-regional - SE Central;text-embedding-3-large-regional Tokens;Usage; 0.0005;NOK
+202411;Storage;Storage;Azure;Microsoft;Tables - LRS - FR Central;LRS Data Stored;Usage; 0.0054;NOK
+202411;Storage;Storage;Azure;Microsoft;Tables - LRS;Batch Write Operations;Usage; 0.0035;NOK
+202411;Storage;Storage;Azure;Microsoft;Blob Storage - Hot LRS - FR Central;All Other Operations;Usage; 0.0014;NOK
+202410;Cognitive Services;AI + Machine Learning;Azure;Microsoft;Image-Dall-E-3 Std LowRes-regnl EP - SE Central;Image-Dall-E-3 Std LowRes-regnl EP Images;Usage;6 817.6035;NOK
+202410;Cognitive Services;AI + Machine Learning;Azure;Microsoft;Az-GPT-3.5-turbo;Az-GPT-3.5-turbo Tokens;Usage;3 477.0482;NOK
+202410;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt 4o 0513 Input regional - SE Central;gpt 4o 0513 Input regional Tokens;Usage;1 042.2336;NOK
+202410;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt-4-turbo-128K Input-regional - SE Central;gpt-4-turbo-128K Input-regional Tokens;Usage; 821.3149;NOK
+202410;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt-4-turbo-128K Output-regional - SE Central;gpt-4-turbo-128K Output-regional Tokens;Usage; 464.8623;NOK
+202410;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt-4o-mini-0718-Inp-regnl - SE Central;gpt-4o-mini-0718-Inp-regnl Tokens;Usage; 426.9973;NOK
+202410;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt 4o 0513 Output regional - SE Central;gpt 4o 0513 Output regional Tokens;Usage; 421.4554;NOK
+202410;Cognitive Services;AI + Machine Learning;Azure;Microsoft;gpt-4o-mini-0718-Outp-regnl - SE Central;gpt-4o-mini-0718-Outp-regnl Tokens;Usage; 317.5965;NOK
+202410;Cognitive Services;AI + Machine Learning;Azure;Microsoft;text-embedding-3-large-regional - SE Central;text-embedding-3-large-regional Tokens;Usage; 0.0010;NOK
+202410;Storage;Storage;Azure;Microsoft;Tables - LRS - FR Central;LRS Data Stored;Usage; 0.0052;NOK
+202410;Storage;Storage;Azure;Microsoft;Tables - LRS;Batch Write Operations;Usage; 0.0034;NOK
+202410;Storage;Storage;Azure;Microsoft;Blob Storage - Hot LRS - FR Central;All Other Operations;Usage; 0.0015;NOK
+202410;Storage;Storage;Azure;Microsoft;Files - LRS;LRS Write Operations;Usage; 0.0000;NOK
+202410;Storage;Storage;Azure;Microsoft;Files - LRS;List Operations;Usage; 0.0000;NOK
+202410;Storage;Storage;Azure;Microsoft;Files - LRS;Read Operations;Usage; 0.0000;NOK
+202410;Key Vault;Security;Azure;Microsoft;Key Vault - Premium;Operations;Usage; 0.0001;NOK
+202410;monthly total;;;;;;;13 789.12;NOK
+202411;monthly total;;;;;;;17 105.05;NOK
+202412;monthly total;;;;;;;9 174.55;NOK
+202501;monthly total;;;;;;;10 805.83;NOK
+202502;monthly total;;;;;;;9 501.05;NOK
+202503;monthly total;;;;;;;11 373.05;NOK
+202504;monthly total;;;;;;;7 858.85;NOK
+202505;monthly total;;;;;;;5 558.72;NOK
+202506;monthly total;;;;;;;1 780.12;NOK
+202507;monthly total;;;;;;; 107.58;NOK
+202508;monthly total;;;;;;;3 123.77;NOK
+202509;monthly total;;;;;;;7 069.93;NOK
+202510;monthly total;;;;;;;6 168.29;NOK
+202511;monthly total;;;;;;;6 269.03;NOK
+202512;monthly total;;;;;;;5 335.32;NOK
+202601;monthly total;;;;;;;3 682.59;NOK
