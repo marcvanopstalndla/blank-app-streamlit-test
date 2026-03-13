@@ -3,7 +3,7 @@ import pandas as pd
 import altair as alt
 
 # App version
-APP_VERSION = "1.0.1"
+APP_VERSION = "1.0.2"
 
 st.title("📊 NDLA Azure Monthly Costs")
 
