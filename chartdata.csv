@@ -1,4 +1,33 @@
 month;ServiceName;ServiceFamily;Provider;PublisherType;Product;Meter;ChargeType;Cost NOK;Currency
+202602;Foundry Models;AI + Machine Learning;Azure;Microsoft;Azure OpenAI - Image-Dall-E-3 Std LowRes-regnl EP - SE Central;Image-Dall-E-3 Std LowRes-regnl EP Images;Usage;1 836.3929;NOK
+202602;Foundry Models;AI + Machine Learning;Azure;Microsoft;Azure OpenAI GPT5 - GPT 5 Mini outpt DZone - SE Central;GPT 5 Mini outpt DZone 1M Tokens;Usage; 543.3202;NOK
+202602;Foundry Models;AI + Machine Learning;Azure;Microsoft;Azure OpenAI GPT5 - GPT 5 Mini Inpt DZone - SE Central;GPT 5 Mini Inpt DZone 1M Tokens;Usage; 166.8295;NOK
+202602;Foundry Models;AI + Machine Learning;Azure;Microsoft;Azure OpenAI - gpt 4o 1120 cached Inp regnl - SE Central;gpt 4o 1120 cached Inp regnl Tokens;Usage; 94.8079;NOK
+202602;Foundry Models;AI + Machine Learning;Azure;Microsoft;Azure OpenAI - gpt 4o 1120 Outp regnl - SE Central;gpt 4o 1120 Outp regnl Tokens;Usage; 67.9529;NOK
+202602;Foundry Models;AI + Machine Learning;Azure;Microsoft;Azure OpenAI - gpt 4o 1120 Inp regnl - SE Central;gpt 4o 1120 Inp regnl Tokens;Usage; 61.1941;NOK
+202602;Foundry Models;AI + Machine Learning;Azure;Microsoft;Azure OpenAI GPT5 - GPT 5 Mini cchd Inpt DZone - SE Central;GPT 5 Mini cchd Inpt DZone 1M Tokens;Usage; 19.9833;NOK
+202602;Foundry Models;AI + Machine Learning;Azure;Microsoft;Azure OpenAI - Speech-to-Text-Batch-Whisper-regnl - SE Central;Speech-to-Text-Batch-Whisper-regnl Unit;Usage; 7.1661;NOK
+202602;Foundry Models;AI + Machine Learning;Azure;Microsoft;Azure OpenAI GPT5 - GPT 5 Mini Inpt Glbl - SE Central;GPT 5 Mini Inpt Glbl 1M Tokens;Usage; 3.6219;NOK
+202602;Foundry Models;AI + Machine Learning;Azure;Microsoft;Azure OpenAI GPT5 - GPT 5 Mini outpt Glbl - SE Central;GPT 5 Mini outpt Glbl 1M Tokens;Usage; 1.4352;NOK
+202602;Foundry Models;AI + Machine Learning;Azure;Microsoft;Azure OpenAI - gpt 4o mini 0718 cached Inp regnl - SE Central;gpt 4o mini 0718 cached Inp regnl Tokens;Usage; 1.1143;NOK
+202602;Foundry Models;AI + Machine Learning;Azure;Microsoft;Azure OpenAI - gpt-4o-mini-0718-Inp-regnl - SE Central;gpt-4o-mini-0718-Inp-regnl Tokens;Usage; 0.8322;NOK
+202602;Foundry Models;AI + Machine Learning;Azure;Microsoft;Azure OpenAI - gpt-4o-mini-0718-Outp-regnl - SE Central;gpt-4o-mini-0718-Outp-regnl Tokens;Usage; 0.6573;NOK
+202602;Foundry Models;AI + Machine Learning;Azure;Microsoft;Azure OpenAI GPT5 - GPT 5 Mini cchd Inpt Glbl - SE Central;GPT 5 Mini cchd Inpt Glbl 1M Tokens;Usage; 0.1617;NOK
+202602;Container Registry;Containers;Azure;Microsoft;Container Registry - Standard;Standard Registry Unit;Usage; 179.7425;NOK
+202602;Foundry Tools;AI + Machine Learning;Azure;Microsoft;Azure Speech - S1;S1 Neural Text To Speech Characters;Usage; 132.5227;NOK
+202602;Foundry Tools;AI + Machine Learning;Azure;Microsoft;Observability - Evaluations input tokens - SE Central;Evaluations input tokens Tokens;Usage; 10.0460;NOK
+202602;Foundry Tools;AI + Machine Learning;Azure;Microsoft;Observability - Evaluations output tokens - SE Central;Evaluations output tokens Tokens;Usage; 0.9412;NOK
+202602;Azure Container Apps;Compute;Azure;Microsoft;Azure Container Apps - Standard - NO East;Standard Memory Idle Usage;Usage; 59.4144;NOK
+202602;Azure Container Apps;Compute;Azure;Microsoft;Azure Container Apps - Standard - NO East;Standard vCPU Idle Usage;Usage; 29.7070;NOK
+202602;Azure Container Apps;Compute;Azure;Microsoft;Azure Container Apps - Standard - NO East;Standard vCPU Active Usage;Usage; 0.5295;NOK
+202602;Azure Container Apps;Compute;Azure;Microsoft;Azure Container Apps - Standard - NO East;Standard Memory Active Usage;Usage; 0.1326;NOK
+202602;SaaS;SaaS;Azure;Marketplace;anthropic-claude-sonnet-4-5-plan;Anthropic Claude Sonnet 4.5 - anthropic-claude-sonnet-4-5-plan - paygo-inference-output-tokens;Usage; 0.1482;NOK
+202602;SaaS;SaaS;Azure;Marketplace;anthropic-claude-sonnet-4-5-plan;Anthropic Claude Sonnet 4.5 - anthropic-claude-sonnet-4-5-plan - paygo-inference-input-tokens;Usage; 0.0577;NOK
+202602;Storage;Storage;Azure;Microsoft;Blob Storage - Hot LRS - SE Central;Hot LRS Write Operations;Usage; 0.0067;NOK
+202602;Storage;Storage;Azure;Microsoft;Blob Storage - Hot LRS - SE Central;Hot LRS Data Stored;Usage; 0.0002;NOK
+202602;Storage;Storage;Azure;Microsoft;Blob Storage - Hot LRS - NO East;LRS List and Create Container Operations;Usage; 0.0002;NOK
+202602;Storage;Storage;Azure;Microsoft;Blob Storage - Hot LRS - NO East;All Other Operations;Usage; 0.0001;NOK
+202602;Key Vault;Security;Azure;Microsoft;Key Vault - Premium;Operations;Usage; 0.0001;NOK
 202601;Foundry Models;AI + Machine Learning;Azure;Microsoft;Image-Dall-E-3 Std LowRes-regnl EP - SE Central;Image-Dall-E-3 Std LowRes-regnl EP Images;Usage;2 056.7153;NOK
 202601;Foundry Models;AI + Machine Learning;Azure;Microsoft;GPT 5 Mini outpt Glbl - SE Central;GPT 5 Mini outpt Glbl 1M Tokens;Usage; 492.7589;NOK
 202601;Foundry Models;AI + Machine Learning;Azure;Microsoft;GPT 5 Mini Inpt Glbl - SE Central;GPT 5 Mini Inpt Glbl 1M Tokens;Usage; 222.9639;NOK
@@ -299,3 +328,4 @@ month;ServiceName;ServiceFamily;Provider;PublisherType;Product;Meter;ChargeType;
 202511;monthly total;;;;;;;6 269.03;NOK
 202512;monthly total;;;;;;;5 335.32;NOK
 202601;monthly total;;;;;;;3 682.59;NOK
+202602;monthly total;;;;;;;3 218.72;NOK
